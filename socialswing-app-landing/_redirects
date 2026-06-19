@@ -1,0 +1,3 @@
+# Intentionally no HTTP redirect is configured for /.
+# The landing page must be served so Open Graph and Twitter crawlers can read metadata.
+# Visitors are redirected client-side from index.html after approximately 1.5 seconds.

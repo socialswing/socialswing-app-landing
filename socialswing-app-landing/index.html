@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Social Swing App</title>
+    <meta name="description" content="Discover 200+ Swing Festivals Worldwide">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://socialswing.app/">
+    <meta http-equiv="refresh" content="2;url=https://www.socialswing.blog/browse-festivals/">
+
+    <meta property="og:title" content="Social Swing App">
+    <meta property="og:description" content="Discover 200+ Swing Festivals Worldwide">
+    <meta property="og:image" content="https://socialswing.app/socialswing-app-og.jpg">
+    <meta property="og:image:secure_url" content="https://socialswing.app/socialswing-app-og.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1731">
+    <meta property="og:image:height" content="909">
+    <meta property="og:image:alt" content="Find Your Next Swing Festival with Social Swing">
+    <meta property="og:url" content="https://socialswing.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Social Swing">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Social Swing App">
+    <meta name="twitter:description" content="Discover 200+ Swing Festivals Worldwide">
+    <meta name="twitter:image" content="https://socialswing.app/socialswing-app-og.jpg">
+    <meta name="twitter:image:alt" content="Find Your Next Swing Festival with Social Swing">
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="preload" href="socialswing-app-og.jpg" as="image">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="landing" aria-labelledby="page-title">
+      <section class="hero">
+        <div class="hero-copy">
+          <a class="brand" href="https://www.socialswing.blog/browse-festivals/" aria-label="Social Swing Festival Directory">
+            <span class="brand-name">
+              <span class="brand-social">Social</span>
+              <span class="brand-swing">Swing</span>
+            </span>
+            <span class="brand-community">Community</span>
+          </a>
+
+          <p class="eyebrow">Social Swing App</p>
+          <h1 id="page-title">Find Your Next Swing Festival</h1>
+          <p class="subheadline">Discover 200+ Swing Festivals Worldwide</p>
+          <p class="supporting">Discover, save and connect with swing festivals around the world.</p>
+
+          <div class="actions">
+            <a class="button" href="https://www.socialswing.blog/browse-festivals/" data-redirect-link>Browse Festivals</a>
+            <p class="redirect-note">Redirecting to the Social Swing Festival Directory...</p>
+          </div>
+        </div>
+
+        <figure class="hero-media" aria-label="Social Swing app preview">
+          <img
+            src="socialswing-app-og.jpg"
+            alt="Social Swing app preview for discovering, saving and connecting with swing festivals worldwide"
+            width="1731"
+            height="909"
+            decoding="async"
+          >
+        </figure>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        var destination = "https://www.socialswing.blog/browse-festivals/";
+        var delay = 1500;
+        var userClicked = false;
+        var manualLink = document.querySelector("[data-redirect-link]");
+
+        if (manualLink) {
+          manualLink.addEventListener("click", function () {
+            userClicked = true;
+          });
+        }
+
+        window.setTimeout(function () {
+          if (!userClicked) {
+            window.location.replace(destination);
+          }
+        }, delay);
+      })();
+    </script>
+  </body>
+</html>
